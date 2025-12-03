@@ -1,0 +1,110 @@
+.modal__image-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.modal__content_type_image {
+  position: relative;
+  background-color: transparent;
+  width: 496px;
+  height: 610px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.modal__image {
+  max-width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+  display: block;
+}
+
+.modal__caption {
+  margin: 0;
+  padding-top: 20px;
+}
+
+.modal__footer {
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #fff;
+  padding-left: 32px;
+}
+
+.modal__weather {
+  margin-top: 12px;
+  padding-bottom: 32px;
+}
+
+.modal__delete-button {
+  position: absolute;
+  bottom: 70px;
+  right: 20px;
+  padding: 8px 16px;
+  background-color: transparent;
+  color: #ff4d00;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.modal__confirm {
+  width: 670px;
+  height: 280px;
+  margin: auto;
+  border: none;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.modal__content_type_confirm {
+  background-color: white;
+  padding: 24px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+.modal__confirm-text {
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-family: "CabinetGrotesk-Regular", sans-serif;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.modal__confirm-delete {
+  background-color: transparent;
+  color: #ff4d00;
+  border: none;
+  padding: 10px 20px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.modal__confirm-cancel {
+  background-color: transparent;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 4px;
+}

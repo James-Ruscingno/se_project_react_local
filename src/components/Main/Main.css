@@ -1,0 +1,18 @@
+.cards__list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  gap: 21px;
+}
+
+.cards__text {
+  font-family: "CabinetGrotesk-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.cards__list-item {
+  border-radius: 5px;
+}
